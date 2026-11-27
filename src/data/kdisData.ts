@@ -108,10 +108,10 @@ export interface NewsDispatchItem {
 
 export const NEWS_DISPATCHES: NewsDispatchItem[] = [
   {
-    id: 'mun-gala-2025',
+    id: 'ai-for-good-2026',
     category: 'AI For Good',
     categoryAccent: 'primary',
-    dateLocation: 'March 14, 2025 • Plot 3540 Magambo Road',
+    dateLocation: 'March 2026 • Plot 3540 Magambo Road',
     title: 'AI For Good',
     summary:
       'The Robotics for Good Youth Challenge is a global UN/ITU competition where young innovators build and program autonomous robots to solve real-world problems aligned with the Sustainable Development Goals.',
@@ -125,10 +125,10 @@ export const NEWS_DISPATCHES: NewsDispatchItem[] = [
       'High table student debate on climate justice and global economics inside the KDIS assembly hall.',
   },
   {
-    id: 'robotics-houston-2025',
+    id: 'ja-intelligent-soil-2026',
     category: 'STEM Exhibition',
     categoryAccent: 'secondary',
-    dateLocation: 'March 28, 2025 • Innovation Centre',
+    dateLocation: 'September 2026 • Innovation Centre',
     title: 'KDIS Innovation Hub Exhibits "Intelligent Soil" at JA program Uganda',
     summary:
       'Intelligent Soil (KDIS) is an AI-powered agri-tech solution helping Ugandan smallholder farmers prevent crop failure and boost yields.',
@@ -142,10 +142,10 @@ export const NEWS_DISPATCHES: NewsDispatchItem[] = [
       'Student robotics engineering team testing an autonomous wheeled bot at the KDIS Maker Lab.',
   },
   {
-    id: 'university-offers-2025',
+    id: 'parc-2026',
     category: 'Pan African Robotics Competition (PARC)',
     categoryAccent: 'primary',
-    dateLocation: 'April 05, 2025 • Sixth Form',
+    dateLocation: 'November 2026 • Sixth Form',
     title: 'Pan African Robotics Competition (PARC)',
     summary:
       'Africa’s premier annual robotics and STEM championship brings together middle school, high school, university, and young professional teams from over 35 countries.',
