@@ -129,7 +129,7 @@ export const NEWS_DISPATCHES: NewsDispatchItem[] = [
     category: 'Company of the Year Exhibition (JA COY)',
     categoryAccent: 'secondary',
     dateLocation: 'September 2026 • Innovation Centre',
-    title: 'KDIS Innovation Hub Exhibits "Intelligent Soil" at JA program Uganda',
+    title: 'KDIS Innovation Hub Exhibits "Intelligent Soil" at Junior Achievers Company Of the Year (JA COY)',
     summary:
       'Intelligent Soil (KDIS) is an AI-powered agri-tech solution helping Ugandan smallholder farmers prevent crop failure and boost yields.',
     fullText: [
