@@ -126,7 +126,7 @@ export const NEWS_DISPATCHES: NewsDispatchItem[] = [
   },
   {
     id: 'ja-intelligent-soil-2026',
-    category: 'Junior Achievers Company of the Year Exhibition (JA COY)',
+    category: 'Company of the Year Exhibition (JA COY)',
     categoryAccent: 'secondary',
     dateLocation: 'September 2026 • Innovation Centre',
     title: 'KDIS Innovation Hub Exhibits "Intelligent Soil" at JA program Uganda',
